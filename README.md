@@ -14,7 +14,7 @@ I've worked in technical SEO and analytics since 2019. Today I lead a team of an
 <tr>
 <td width="50%" valign="top">
 <b><a href="https://github.com/brandvoxx/schema-generator">Schema Generator</a></b><br>
-Builds JSON-LD structured data for any page.
+Builds JSON-LD structured data for any page. <a href="https://brandvoxx.github.io/schema-generator/">Live demo</a>
 </td>
 <td width="50%" valign="top">
 <b><a href="https://github.com/brandvoxx/sf-semantic-analyzer">SF Semantic Analyzer</a></b><br>
@@ -34,7 +34,7 @@ Bulk submissions to the Google Indexing API.
 <tr>
 <td valign="top">
 <b>Embedding apps</b><br>
-<a href="https://github.com/brandvoxx/uc-2-internal-linking">Internal linking</a>, <a href="https://github.com/brandvoxx/uc-3-keyword-mapping">keyword mapping</a>, <a href="https://github.com/brandvoxx/uc-4-content-clustering">content clustering</a> and <a href="https://github.com/brandvoxx/uc-6-hreflang-mapping">hreflang matching</a> with vector embeddings.
+<a href="https://github.com/brandvoxx/internal-linking-embeddings">Internal linking</a>, <a href="https://github.com/brandvoxx/keyword-mapping-embeddings">keyword mapping</a>, <a href="https://github.com/brandvoxx/content-clustering-embeddings">content clustering</a> and <a href="https://github.com/brandvoxx/hreflang-mapping-embeddings">hreflang matching</a> with vector embeddings.
 </td>
 <td valign="top">
 <b><a href="https://github.com/brandvoxx/okf-knowledge-bundle">OKF Knowledge Bundle</a></b><br>
