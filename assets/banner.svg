@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 360" width="1280" height="360" role="img" aria-label="Mohyee Rageb, SEO lead and tool builder">
+  <title>Mohyee Rageb, SEO lead and tool builder</title>
+  <rect width="1280" height="360" rx="28" fill="#0F172A"/>
+  <g stroke="#334155" stroke-width="3" fill="none" stroke-linecap="round">
+    <path d="M1010 92 L900 180 M1010 92 L1010 180 M1010 92 L1120 180"/>
+    <path d="M900 180 L850 268 M900 180 L950 268 M1010 180 L1010 268 M1120 180 L1070 268 M1120 180 L1170 268"/>
+    <path d="M950 268 C980 310 1040 310 1070 268" stroke="#2DD4BF" stroke-dasharray="2 12"/>
+  </g>
+  <g fill="#1E293B" stroke="#475569" stroke-width="3">
+    <circle cx="900" cy="180" r="16"/><circle cx="1010" cy="180" r="16"/>
+    <circle cx="850" cy="268" r="12"/><circle cx="1010" cy="268" r="12"/><circle cx="1170" cy="268" r="12"/>
+  </g>
+  <circle cx="1010" cy="92" r="22" fill="#2DD4BF"/>
+  <circle cx="1120" cy="180" r="16" fill="#FBBF24"/>
+  <circle cx="950" cy="268" r="12" fill="#2DD4BF"/>
+  <circle cx="1070" cy="268" r="12" fill="#2DD4BF"/>
+  <text x="84" y="128" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="30" font-weight="600" letter-spacing="5" fill="#2DD4BF">brandvoxx</text>
+  <text x="80" y="232" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="104" font-weight="700" fill="#F8FAFC">Mohyee Rageb</text>
+  <text x="84" y="292" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="34" fill="#CBD5E1">SEO lead and tool builder</text>
+</svg>
