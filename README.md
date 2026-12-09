@@ -1,14 +1,20 @@
 <p align="center">
-  <img src="./assets/banner.svg" alt="Mohyee Rageb, SEO lead and tool builder" width="100%">
+  <img src="./assets/banner.svg" alt="Mohyee Rageb, tools for search, analytics and AI workflows" width="100%">
 </p>
 
-### I lead SEO teams and build the tools they run on.
+### Hi, I'm Mohyee. I build tools for work I don't want to do twice.
 
-I've worked in technical SEO and analytics since 2019. Today I lead a team of analysts across 50 to 60 client accounts, and I turn the work we repeat into AI workflows and small tools.
+Most of what's here started as a task I kept repeating in my SEO and analytics work: redirect maps, schema markup, internal links, tracking checks. I turn jobs like these into small apps, AI workflows and agent skills, then keep improving them as I use them.
 
-**What I work on:** technical SEO, site migrations, GA4 and Google Tag Manager, Consent Mode, AI search visibility, Claude skills and MCP servers.
+**What I'm working on**
 
-## Tools I've built
+- Agent skills and MCP servers that check their findings against live Search Console, GA4 and site data
+- Embedding apps for redirect mapping, internal linking and content clustering
+- [Snipsera](https://snipsera.com), a free screenshot and screen recording app for Windows 11
+
+**How I build:** Python and TypeScript, with Claude and Codex as coding partners. Streamlit for quick apps, Next.js and FastAPI for bigger ones, C# and .NET for Windows.
+
+## Things I've built
 
 <table>
 <tr>
@@ -53,6 +59,10 @@ Free, open source screenshot and screen recording app for Windows 11.
 </tr>
 </table>
 
+## Side projects
+
+**[anime-sync](https://github.com/brandvoxx/anime-sync)** keeps my anime watch history in sync across trackers after a third-party sync tool broke.
+
 ## Stack
 
 <p>
@@ -60,6 +70,10 @@ Free, open source screenshot and screen recording app for Windows 11.
 </p>
 
 Also Streamlit, SQL, Screaming Frog, DataForSEO and n8n.
+
+## Off the clock
+
+Anime, Linux, and coffee.
 
 ## Find me
 
