@@ -18,6 +18,12 @@ Most of what's here started as a task I kept repeating in my SEO and analytics w
 
 <table>
 <tr>
+<td colspan="2" valign="top">
+<b><a href="https://copypilot.app">CopyPilot</a></b><br>
+AI copy production for SEO teams and agencies: title tags and H1s from Search Console data, page intros from search signals, FAQs with schema markup, and full page copy in one pipeline. Built with Next.js, FastAPI and Supabase. The code is private. <a href="https://copypilot.app/signup">Request access</a>
+</td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <b><a href="https://github.com/brandvoxx/schema-generator">Schema Generator</a></b><br>
 Builds JSON-LD structured data for any page. <a href="https://brandvoxx.github.io/schema-generator/">Live demo</a>
